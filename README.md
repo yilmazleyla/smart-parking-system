@@ -20,6 +20,3 @@ This is a **Smart Parking System** developed using an Arduino Uno. The system is
 - I2C LCD Display (20x4)  
 - Jumper Wires  
 - Breadboard (optional)
-
-## Smart Parking System Image
-<img width="733" height="821" alt="Akıllı Otopark Projesi" src="https://github.com/user-attachments/assets/6461c567-cb25-4638-bc6c-41642e20e430" />
