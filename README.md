@@ -1,4 +1,6 @@
 # Smart Parking System 🚗🅿️
+<img width="733" height="821" alt="Akıllı Otopark Projesi" src="https://github.com/user-attachments/assets/2cfc09bc-a4ae-43ef-bfb3-464f1ce41b7b" />
+
 
 This is a **Smart Parking System** developed using an Arduino Uno. The system is capable of detecting the availability of parking spots and displaying the data on an LCD screen, as well as controlling an entry barrier using a servo motor.
 
